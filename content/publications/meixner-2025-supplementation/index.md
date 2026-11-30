@@ -10,7 +10,7 @@ authors:
 - Woo-Hwi Yang
 - Billy Sperlich
 date: '2025-02-01'
-publishDate: '2026-11-23T17:53:27.501626Z'
+publishDate: '2026-11-30T18:56:45.460585Z'
 publication_types:
 - article-journal
 publication: '*Current Developments in Nutrition*'
