@@ -9,7 +9,7 @@ authors:
 - Kobe Vermeire
 - Jan Boone
 date: '2025-08-01'
-publishDate: '2026-11-30T18:56:45.453819Z'
+publishDate: '2026-12-07T18:59:41.734849Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'

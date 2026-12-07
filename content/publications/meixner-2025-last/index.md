@@ -6,7 +6,7 @@ authors:
 - Michael J. Joyner
 - Billy Sperlich
 date: '2025-12-01'
-publishDate: '2026-11-30T18:56:45.440356Z'
+publishDate: '2026-12-07T18:59:41.727793Z'
 publication_types:
 - article-journal
 publication: '*Journal of Applied Physiology*'

@@ -7,7 +7,7 @@ authors:
 - Hans-Christer Holmberg
 - Billy Sperlich
 date: '2025-01-01'
-publishDate: '2026-11-30T18:56:45.477418Z'
+publishDate: '2026-12-07T18:59:41.745858Z'
 publication_types:
 - article-journal
 publication: '*Translational Sports Medicine*'
