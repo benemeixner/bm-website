@@ -9,7 +9,7 @@ authors:
 - Jan Boone
 - Billy Sperlich
 date: '2024-11-01'
-publishDate: '2026-12-07T18:59:41.749344Z'
+publishDate: '2026-12-15T01:18:09.708029Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'

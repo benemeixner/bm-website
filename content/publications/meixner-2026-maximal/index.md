@@ -6,7 +6,7 @@ authors:
 - Peter Leo
 - Billy Sperlich
 date: '2026-09-01'
-publishDate: '2026-12-07T18:59:41.691388Z'
+publishDate: '2026-12-15T01:18:09.658549Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'

@@ -8,7 +8,7 @@ authors:
 - Marcelle Schaffarczyk
 - Billy Sperlich
 date: '2026-10-01'
-publishDate: '2026-12-07T18:59:41.687793Z'
+publishDate: '2026-12-15T01:18:09.654956Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Sports and Active Living*'

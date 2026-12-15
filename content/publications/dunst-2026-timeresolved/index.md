@@ -5,7 +5,7 @@ authors:
 - Katharina Dunst
 - Benedikt Meixner
 date: '2026-11-01'
-publishDate: '2026-12-07T18:59:41.684072Z'
+publishDate: '2026-12-15T01:18:09.651282Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'

@@ -6,7 +6,7 @@ authors:
 - Mascha Lenk
 - Billy Sperlich
 date: '2026-03-01'
-publishDate: '2026-12-07T18:59:41.713240Z'
+publishDate: '2026-12-15T01:18:09.672604Z'
 publication_types:
 - article-journal
 publication: '*FASEB BioAdvances*'
