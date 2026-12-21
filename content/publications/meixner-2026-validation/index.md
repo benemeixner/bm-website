@@ -8,7 +8,7 @@ authors:
 - Silvia Achtzehn
 - Billy Sperlich
 date: '2026-04-01'
-publishDate: '2026-12-15T01:18:09.669151Z'
+publishDate: '2026-12-21T14:51:30.121212Z'
 publication_types:
 - article-journal
 publication: '*Biology Open*'

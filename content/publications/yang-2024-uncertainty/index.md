@@ -6,7 +6,7 @@ authors:
 - Benedikt Johannes Meixner
 - Billy Sperlich
 date: '2024-10-01'
-publishDate: '2026-12-15T01:18:09.711577Z'
+publishDate: '2026-12-21T14:51:30.176006Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'

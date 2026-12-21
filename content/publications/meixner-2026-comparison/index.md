@@ -10,7 +10,7 @@ authors:
 - Billy Sperlich
 - Peter Düking
 date: '2026-03-01'
-publishDate: '2026-12-15T01:18:09.679593Z'
+publishDate: '2026-12-21T14:51:30.134613Z'
 publication_types:
 - article-journal
 publication: '*Frontiers in Education*'

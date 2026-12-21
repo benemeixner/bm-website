@@ -9,7 +9,7 @@ authors:
 - Florian Engel
 - Franziska Beck
 date: '2026-07-01'
-publishDate: '2026-12-15T01:18:09.662034Z'
+publishDate: '2026-12-21T14:51:30.111659Z'
 publication_types:
 - article-journal
 publication: '*Journal of NeuroEngineering and Rehabilitation*'
