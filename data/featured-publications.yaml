@@ -2,18 +2,19 @@
 # Each key corresponds to a folder under content/publications/.
 # The sync workflow applies featured: true and the summary automatically.
 featured:
+  - key: meixner-2026-modeling
+    summary: >-
+      Uses the six World Marathon Majors as natural experiments to quantify how
+      weather, course characteristics and the post-2017 footwear era shape elite
+      performance, with wet bulb globe temperature as the most consistent
+      environmental predictor.
+
   - key: meixner-2025-zone
     summary: >-
       Compares individual variability across common Zone 2 intensity definitions
       (lactate threshold, ventilatory threshold, fat oxidation peak, etc.) in trained
       athletes, showing that the boundaries vary substantially depending on which
       criterion is used.
-
-  - key: meixner-2024-relationship
-    summary: >-
-      Examines how peak capillary lactate accumulation and body composition jointly
-      determine the mechanical energy equivalent of lactate (EqLa) during maximal
-      sprint cycling, with implications for estimating vLamax from sprint tests.
 
   - key: meixner-2026-maximal
     summary: >-

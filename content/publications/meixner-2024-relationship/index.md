@@ -14,6 +14,5 @@ publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'
 doi: 10.1007/s00421-024-05529-9
-featured: true
 summary: 'Examines how peak capillary lactate accumulation and body composition jointly determine the mechanical energy equivalent of lactate (EqLa) during maximal sprint cycling, with implications for estimating vLamax from sprint tests.'
 ---
