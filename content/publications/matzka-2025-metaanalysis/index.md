@@ -7,7 +7,7 @@ authors:
 - Benedikt Meixner
 - Billy Sperlich
 date: '2025-10-01'
-publishDate: '2026-12-21T14:51:30.148156Z'
+publishDate: '2026-12-28T16:11:00.395795Z'
 publication_types:
 - article-journal
 publication: '*Physiological Reports*'

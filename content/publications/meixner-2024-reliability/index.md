@@ -9,7 +9,7 @@ authors:
 - Jan Boone
 - Billy Sperlich
 date: '2024-05-01'
-publishDate: '2026-12-21T14:51:30.180494Z'
+publishDate: '2026-12-28T16:11:00.443263Z'
 publication_types:
 - article-journal
 publication: '*Physiological Reports*'

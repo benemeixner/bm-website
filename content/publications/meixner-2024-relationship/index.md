@@ -9,10 +9,9 @@ authors:
 - Jan Boone
 - Billy Sperlich
 date: '2024-11-01'
-publishDate: '2026-12-21T14:51:30.171498Z'
+publishDate: '2026-12-28T16:11:00.429802Z'
 publication_types:
 - article-journal
 publication: '*European Journal of Applied Physiology*'
 doi: 10.1007/s00421-024-05529-9
-summary: 'Examines how peak capillary lactate accumulation and body composition jointly determine the mechanical energy equivalent of lactate (EqLa) during maximal sprint cycling, with implications for estimating vLamax from sprint tests.'
 ---
